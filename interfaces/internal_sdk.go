@@ -8,8 +8,9 @@ import (
 // InternalSDKOperation defines the interface that this SDK implements
 // This matches the interface from the main Apito Engine
 type InternalSDKOperation interface {
-	// GenerateTenantToken generates a new tenant token for the specified tenant ID
-	GenerateTenantToken(ctx context.Context, token string, tenantID string) (string, error)
+	// GenerateTenantToken generates a new tenant token (engine: tenant_id, duration YYYY-MM-DD, optional role).
+	// Auth uses the SDK client API key. Empty duration and role are interpreted by the SDK/engine defaults.
+	GenerateTenantToken(ctx context.Context, tenantID, duration, role string) (string, error)
 
 	// GetProjectDetails retrieves project details for the given project ID
 	//GetProjectDetails(ctx context.Context, projectID string) (*protobuff.Project, error)
