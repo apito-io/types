@@ -1,0 +1,11 @@
+id: example-plugin
+title: Example
+version: "1.0.0"
+enable: true
+debug: false
+language: go
+binary_path: example-plugin
+handshake_config:
+  protocol_version: 1
+  magic_cookie_key: APITO_PLUGIN
+  magic_cookie_value: apito_plugin_magic_cookie_v1

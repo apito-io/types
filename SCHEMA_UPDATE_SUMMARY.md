@@ -171,10 +171,6 @@ If you have existing config files with numeric values:
 
 - ✅ `open-core/services/plugin/yaml_plugin_loader.go` - Updated loader logic
 
-### In udbhabon-plugins:
-
-- ✅ `hc-suchok-plugin/config.yml` - Updated to use string values
-
 ## Testing
 
 The schema has been tested and verified to work correctly with YAML unmarshaling. All fields are properly populated and readable.

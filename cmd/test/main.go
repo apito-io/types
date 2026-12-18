@@ -10,7 +10,7 @@ import (
 
 func main() {
 	// Read the config file
-	data, err := os.ReadFile("/Users/diablo/go/src/gitlab.com/apito.io/udbhabon-plugins/hc-suchok-plugin/config.yml")
+	data, err := os.ReadFile("fixture.yml")
 	if err != nil {
 		fmt.Printf("Error reading file: %v\n", err)
 		os.Exit(1)
